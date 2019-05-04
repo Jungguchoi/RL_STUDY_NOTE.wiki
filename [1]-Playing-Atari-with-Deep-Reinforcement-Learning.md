@@ -1,3 +1,7 @@
+* Mnih et al, 2013. Algorithm: DQN
+* 논문 링크 : https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf
+
+
 월요일 <pre>
 09:00 ~ 10:00 주간회의(혁신학습실)
 10:00 ~ 11:00 R-CDM 회의(원광대)
