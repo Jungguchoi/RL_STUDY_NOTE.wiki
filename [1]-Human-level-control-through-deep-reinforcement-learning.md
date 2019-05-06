@@ -28,10 +28,14 @@ Methods <pre>
      목표로 함. 
      (본 연구에서 저자들은 optimal action-value function을 approximation 하기 위해서 
       deep convolutional neural network를 적용)
+
 <div>
 <img width="1246" alt="optimal_Q_funct" src="https://user-images.githubusercontent.com/35019316/57204578-b2dbdc00-6ff3-11e9-85ae-09fb310068a0.png">
 </div>
 
+
 2. 연구를 위해 저자들이 적용한 추가적인 metric 들
-2-1) 
+2-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 한다는 사실 
+     이 알려져 있음.
+2-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 
 </pre>
