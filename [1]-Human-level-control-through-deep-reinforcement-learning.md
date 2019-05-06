@@ -78,7 +78,7 @@
      (agent가 action selection 위해 사용하는 연산량보다 emulator의 one-step이 연산량
       이 훨씬 적기 때문에 연산량의 효율 증가)
 
-5. Training algorithm for Deep Q-network
+5. Training algorithm for Deep Q-network with background
 
 5-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 
      한다는 사실이 알려져 있음
@@ -97,6 +97,22 @@
 5-5) Target network란, 동일한 네트워크를 만들어 놓고 일정 학습을 진행한 후에 주기적으로 
      update를 함으로써, target Q-value를 고정하는 효과를 줌
      (이 역시 correlation을 줄이는 효과)
+
+<div>
+<img width="863" alt="dqn_algorithm_training" src="https://user-images.githubusercontent.com/35019316/57228699-63c39480-704f-11e9-8c8b-d27465e853c9.png">
+</div>
+</pre>
+
+## Result
+<pre>
+1. Agent 학습을 확인하기 위한 지표들
+
+1-1) Agent의 average score-per-episode와
+            average predicted Q-value를 비교
+
+<div>
+
+</div>
 
 
 </pre>
