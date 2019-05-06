@@ -62,22 +62,40 @@
      마지막 hidden layer: 512개 길이의 fully connected layer
      output: action 갯수
 
+<div>
+<img width="846" alt="dqn_network" src="https://user-images.githubusercontent.com/35019316/57227658-e72fb680-704c-11e9-96cc-5be96a6b2f1f.png">
+</div>
 
-     
+4. Training detail
 
-2-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 
-     한다는 사실이 알려져 있음.
-2-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 observation sequence간의 correlation
+4-1) Reward clipping:
+     positive reward를 +1로 negative reward를 -1, unchanged reward를 0으로 고정
+     (여러 게임에 동일한 learning rate 적용이 가능하게 됨) 
+
+4-2) frame-skipping technique:
+     모든 frame을 agent에게 제공하지 않고, k개의 frame만 제공하며 마지막 frame은 반복하여
+     제공
+     (agent가 action selection 위해 사용하는 연산량보다 emulator의 one-step이 연산량
+      이 훨씬 적기 때문에 연산량의 효율 증가)
+
+5. Training algorithm for Deep Q-network
+
+5-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 
+     한다는 사실이 알려져 있음
+
+5-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 observation sequence간의 correlation
      이 원인으로 작용
      (target value와 현재 value간의 correlation으로 인해서 매번의 action 후 data 
       distribution에 상당한 변화를 주고 최적화에 방해가 됨)
-2-3) Experience replay, Target network라는 2가지 추가적인 방법을 적용하여 문제를 해결
-     하고자 함.
-2-4) Experience replay란, 에이전트가 학습하는 동안 경험한 (s,a,r,s')들을 따로 저장하여 두고,
-     그곳에서 random 하게 샘플링하여 에이전트 학습에 활용하는 기법.
+
+5-3) Experience replay, Target network라는 2가지 추가적인 방법을 적용하여 문제를 해결
+
+5-4) Experience replay 란, 에이전트가 학습하는 동안 경험한 (s,a,r,s')들을 따로 저장하여 
+     두고, 그곳에서 random 하게 샘플링하여 에이전트 학습에 활용하는 기법
      (결과적으로 sequence내 correlation을 줄이게 됨)
-2-5) Target network란, 동일한 네트워크를 만들어 놓고 일정 학습을 진행한 후에 주기적으로 update를 
-     함으로써, target Q-value를 고정하는 효과를 줌.
+
+5-5) Target network란, 동일한 네트워크를 만들어 놓고 일정 학습을 진행한 후에 주기적으로 
+     update를 함으로써, target Q-value를 고정하는 효과를 줌
      (이 역시 correlation을 줄이는 효과)
 
 
