@@ -34,8 +34,12 @@ Methods <pre>
 </div>
 
 
-2. 연구를 위해 저자들이 적용한 추가적인 metric 들
-2-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 한다는 사실 
-     이 알려져 있음.
-2-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 
+2. 연구를 위해 저자들이 적용한 추가적인 method 들
+2-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 
+     한다는 사실이 알려져 있음.
+2-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 observation sequence간의 correlation
+     이 원인으로 작용
+     (target value와 현재 value간의 correlation으로 인해서 매번의 action 후 data 
+      distribution에 변화를 주고 최적화에 방해가 됨)
+2-3) 
 </pre>
