@@ -40,6 +40,12 @@ Methods <pre>
 2-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 observation sequence간의 correlation
      이 원인으로 작용
      (target value와 현재 value간의 correlation으로 인해서 매번의 action 후 data 
-      distribution에 변화를 주고 최적화에 방해가 됨)
-2-3) 
+      distribution에 상당한 변화를 주고 최적화에 방해가 됨)
+2-3) Experience replay, Target network라는 2가지 추가적인 방법을 적용하여 문제를 해결
+     하고자 함.
+2-4) Experience replay란, 에이전트가 학습하는 동안 경험한 (s,a,r,s')들을 따로 저장하여 두고,
+     그곳에서 random 하게 샘플링하여 에이전트 학습에 활용하는 기법.
+     (결과적으로 sequence내 corrleation을 줄이게 됨)
+2-5) Target network란, 동일한 네트워크를 만들어 놓고 일정 학습을 진행한 후에 
+
 </pre>
