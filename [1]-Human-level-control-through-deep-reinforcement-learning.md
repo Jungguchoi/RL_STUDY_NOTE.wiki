@@ -1,6 +1,6 @@
 * DQN 관련 논문은 2가지가 있습니다. 첫째는 2013년 NIPS tutorial의 자료이고 두번째는 발전되어 2015년도에 Nature에 실린 논문입니다.
 * (제 정리노트에서는 2015년도 논문을 기반으로 내용을 정리하겠습니다)
-* Algorithm: DQN
+* Algorithm : DQN
 * 논문 링크(2013년도 NIPS) : https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf
 * 논문 링크(2015년도 Nature) : https://www.nature.com/articles/nature14236
 * 참고자료 링크 : https://curt-park.github.io/2018-05-17/dqn/
@@ -122,12 +122,31 @@
 
 3. t-SNE 통해 DQN의 첫번째 hidden layer의 representation 시각화
 
-3-1) figure의 색은 value를 의미(빨간색은 높은 value를 의미)
-
-3-2) 
-
 <div>
 <img width="840" alt="dqn_t_sne_result" src="https://user-images.githubusercontent.com/35019316/57229650-99697d00-7051-11e9-88f1-366d63c4d6c9.png">
 </div>
+
+3-1) figure의 색은 value를 의미 (빨간색은 높은 value를 의미)
+
+3-2) 유사한 value를 가진 state들 끼리 mapping 된 결과를 보여줌.
+
+</pre>
+
+## Discussion
+<pre>
+
+1. 사전지식 없이 다른 환경에서 적용가능한 single architecture 를 제시
+
+2. 딥러닝과 강화학습의 성공적인 결합을 보여줌
+
+</pre>
+
+## Self-feedback
+<pre>
+강점:
+1) 기존에 한계점이었던 RL + DL을 target network와 experience replay로 해결!
+한계점:
+1) 오로지 아타리게임의 환경에 적용되었다는 점
+   (문제가 scale-up 되면 알고리즘의 한계점 들어날것) 
 
 </pre>
