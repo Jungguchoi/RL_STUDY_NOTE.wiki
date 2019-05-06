@@ -32,5 +32,6 @@ Methods <pre>
 <img width="1246" alt="optimal_Q_funct" src="https://user-images.githubusercontent.com/35019316/57204578-b2dbdc00-6ff3-11e9-85ae-09fb310068a0.png">
 </div>
 
-2.  
+2. 연구를 위해 저자들이 적용한 추가적인 metric 들
+2-1) 
 </pre>
