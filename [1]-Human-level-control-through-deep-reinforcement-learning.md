@@ -122,6 +122,12 @@
 
 3. t-SNE 통해 DQN의 첫번째 hidden layer의 representation 시각화
 
-3-1) 
+3-1) figure의 색은 value를 의미(빨간색은 높은 value를 의미)
+
+3-2) 
+
+<div>
+<img width="840" alt="dqn_t_sne_result" src="https://user-images.githubusercontent.com/35019316/57229650-99697d00-7051-11e9-88f1-366d63c4d6c9.png">
+</div>
 
 </pre>
