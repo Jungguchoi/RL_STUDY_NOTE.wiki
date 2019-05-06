@@ -3,6 +3,7 @@
 * Algorithm: DQN
 * 논문 링크(2013년도 NIPS) : https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf
 * 논문 링크(2015년도 Nature) : https://www.nature.com/articles/nature14236
+* 참고자료 링크 : https://curt-park.github.io/2018-05-17/dqn/
 
 
 Introduction <pre>
