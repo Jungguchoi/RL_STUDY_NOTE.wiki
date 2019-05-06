@@ -16,7 +16,7 @@ Introduction <pre>
 </pre>
 
 Methods <pre>
-1.강화학습의 기본적인 framework
+1.강화학습의 framework
 1-1) 에이전트는 환경과 상호작용하며   
 
 </pre>
