@@ -6,25 +6,32 @@
 * 참고자료 링크 : https://curt-park.github.io/2018-05-17/dqn/
 
 
-Introduction <pre>
-1. 강화학습은 에이전트가 환경에서 그들의 control을 어떻게 최적화하는지에 대한 이론적 해석을 제공하였음.
+## Introduction 
+<pre>
+1. 강화학습은 에이전트가 환경에서 그들의 control을 어떻게 최적화하는지에 대한 이론적 해석을 제공하였음.  
+
 2. 하지만, 강화학습을 real-world의 complexity에 적용하기에는 제한점이 존재.
-(에이전트는 환경이 제공하는 high-dimentional sensory input으로 부터 학습을 해야함)
-3. 근래 Deep-learning이 발전을 통해 raw sensory data로부터 
-most abstract representation의 학습이 가능한 ANN이 제시되었음.
-(CNN - convolutional filter 사용하는 ANN)
+   (에이전트는 환경이 제공하는 high-dimentional sensory input으로 부터 학습을 해야함)
+
+3. 근래 Deep-learning의 발전을 통해 raw sensory data로부터 
+   most abstract representation의 학습이 가능한 방법들이 제시되었음.
+   (CNN - convolutional filter 사용하는 ANN)
+
 4. 저자들은 Deep learning과 강화학습을 결합하여 
-Deep Q-network라 명명하는 새로운 에이전트를 제시하고자 함.
-(high-dimentioal sensory input을 학습 가능한 에이전트)
+   Deep Q-network라 명명하는 새로운 에이전트를 제시하고자 함.
+   (high-dimentioal sensory input을 학습 가능한 에이전트)
 </pre>
 
-Methods <pre>
-1.강화학습의 framework 제시
+## Methods 
+<pre>
+1.강화학습의 Basic framework
 <div>
 <img width="590" alt="RL_framework" src="https://user-images.githubusercontent.com/35019316/57204301-d9007c80-6ff1-11e9-876d-5abc8798ef17.png">
 </div>
-1-1) 에이전트는 환경으로부터 받은 Observation, reward 그리고 자신이 직접 선택하는 action을 
-     통해 상호작용함.
+
+1-1) 에이전트는 환경으로부터 받은 Observation, Reward, 그것을 기반으로 선택하는 Action을 
+     통해 환경과 서로 상호작용함.
+
 1-2) 에이전트는 cumulative future reward를 최대화하는 action을 선택하도록 학습하는것을 
      목표로 함. 
      (본 연구에서 저자들은 optimal action-value function을 approximation 하기 위해서 
@@ -34,8 +41,30 @@ Methods <pre>
 <img width="1246" alt="optimal_Q_funct" src="https://user-images.githubusercontent.com/35019316/57204578-b2dbdc00-6ff3-11e9-85ae-09fb310068a0.png">
 </div>
 
+2. image 대한 Preprocessing
 
-2. 연구를 위해 저자들이 적용한 추가적인 method 들
+2-1) 현재 encoding 중인 image와 이전 단계의 image에서 가장 큰 색상값을 취함.
+     (아타리게임에서 짝수 frame과 홀수 frame에서 번갈아 보여주는 화면을 하나의
+      화면에 표시하도록 하기 위하여)
+
+2-2) RGB 요소 중 밝기를 의미하는 Y 채널만을 추출하고, 84x84 사이즈로 rescale.
+
+3. model architecture
+
+3-1) 기존 접근방식은 history-action pair를 input, Q value를 output으로 설정하였으나
+     하나의 action을 계산하기 위한 연산량이 증가하여 비효율적임.
+     대신, state를 input, action에 대한 Q value를 output으로 설정.
+
+3-2) input: 84x84x4 image
+     첫번째 hidden layer: 32개의 8x8 filter, stride 4 + rectifier non-linearity
+     두번째 hidden layer: 64개의 4x4 filter, stride 2 + rectifier non-linearity
+     세번째 hidden layer: 64개의 3x3 filter, stride 1 + rectifier non-linearity
+     마지막 hidden layer: 512개 길이의 fully connected layer
+     output: action 갯수
+
+
+     
+
 2-1) 강화학습은 non-linear function approximator(NN) 적용시 unstable하고 diverge 
      한다는 사실이 알려져 있음.
 2-2) 위에서 제시한 문제점들의 원인으로 알려진 것은 observation sequence간의 correlation
