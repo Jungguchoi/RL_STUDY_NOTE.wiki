@@ -18,13 +18,16 @@ Deep Q-network라 명명하는 새로운 에이전트를 제시하고자 함.
 </pre>
 
 Methods <pre>
-1.강화학습의 framework
+1.강화학습의 framework 제시
 <div>
 <img width="590" alt="RL_framework" src="https://user-images.githubusercontent.com/35019316/57204301-d9007c80-6ff1-11e9-876d-5abc8798ef17.png">
 </div>
 1-1) 에이전트는 환경으로부터 받은 Observation, reward 그리고 자신이 직접 선택하는 action을 통해 상호작용함.
 1-2) 에이전트는 cumulative future reward를 최대화하는 action을 선택하도록 학습하는것을 목표로 함. 
-1-3) 본 연구에서 저자들은 optimal action-value function을 approximation 하기 위해서 deep convolutional neural network를 적용함.
+(본 연구에서 저자들은 optimal action-value function을 approximation 하기 위해서 deep convolutional neural network를 적용)
+<div>
+<img width="1246" alt="optimal_Q_funct" src="https://user-images.githubusercontent.com/35019316/57204578-b2dbdc00-6ff3-11e9-85ae-09fb310068a0.png">
+</div>
 
 2.  
 </pre>
