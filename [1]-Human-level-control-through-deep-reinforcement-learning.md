@@ -49,6 +49,6 @@ Methods <pre>
 2-5) Target network란, 동일한 네트워크를 만들어 놓고 일정 학습을 진행한 후에 주기적으로 update를 
      함으로써, target Q-value를 고정하는 효과를 줌.
      (이 역시 correlation을 줄이는 효과)
-  
+
 
 </pre>
