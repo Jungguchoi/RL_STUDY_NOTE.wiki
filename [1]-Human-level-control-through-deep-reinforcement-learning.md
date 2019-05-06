@@ -9,7 +9,8 @@ Introduction <pre>
 1. 강화학습은 에이전트가 환경에서 그들의 control을 어떻게 최적화하는지에 대한 이론적 해석을 제공하였음.
 2. 하지만, 강화학습을 real-world의 complexity에 적용하기에는 제한점이 존재.
 (에이전트는 환경이 제공하는 high-dimentional sensory input으로 부터 학습을 해야함)
-3. 근래 Deep-learning이 발전을 통해 raw sensory data로부터 most abstract representation의 학습이 가능한 ANN이 제시되었음.
+3. 근래 Deep-learning이 발전을 통해 raw sensory data로부터 
+most abstract representation의 학습이 가능한 ANN이 제시되었음.
 (CNN - convolutional filter 사용하는 ANN)
 4. 저자들은 Deep learning과 강화학습을 결합하여 Deep Q-network라 명명하는 새로운 에이전트를 제시하고자 함.
 (high-dimentioal sensory input을 학습 가능한 에이전트)
