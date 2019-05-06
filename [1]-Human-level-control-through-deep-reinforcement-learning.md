@@ -109,21 +109,19 @@
 
 1-1) Agent의 average score-per-episode와
             average predicted Q-value를 비교
-
 <div>
 <img width="939" alt="dqn_learning_indices" src="https://user-images.githubusercontent.com/35019316/57229128-53f88000-7050-11e9-9e0a-f1d111d93ffe.png">
 </div>
-
 1-2) agent 학습의 지표로써, score와 Q-value도 함께 비교가 필요하다!
      (agent의 목표는 value function을 최대화 하는 것이므로!)
 
 2. 사람이 실행한 게임의 score와 비교
-
 <div>
-
+<img width="612" alt="dqn_human_result" src="https://user-images.githubusercontent.com/35019316/57229431-07fa0b00-7051-11e9-9dee-ca0fe78877a8.png">
 </div>
 
-     
+3. t-SNE 통해 DQN의 첫번째 hidden layer의 representation 시각화
 
+3-1) 
 
 </pre>
