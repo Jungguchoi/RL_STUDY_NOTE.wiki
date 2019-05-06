@@ -19,6 +19,9 @@ Deep Q-network라 명명하는 새로운 에이전트를 제시하고자 함.
 
 Methods <pre>
 1.강화학습의 framework
-1-1) 에이전트는 환경과 상호작용하며   
-
+<div>
+<img width="590" alt="RL_framework" src="https://user-images.githubusercontent.com/35019316/57204301-d9007c80-6ff1-11e9-876d-5abc8798ef17.png">
+</div>
+1-1) 에이전트는 환경으로부터 받은 Observation, reward 그리고 자신이 직접 선택하는 action을 통해 상호작용함.
+1-2) 에이전트는 cumulative future reward를 최대화하는 action을 선택하도록 학습하는것을 목표로 함.   
 </pre>
