@@ -148,6 +148,6 @@
 1) 기존에 한계점이었던 RL + DL을 target network와 experience replay로 해결!
 한계점:
 1) 오로지 아타리게임의 환경에 적용되었다는 점
-   (문제가 scale-up 되면 알고리즘의 한계점 들어날것) 
+   (문제가 scale-up 되면 알고리즘의 한계점 들어날것으로 예상) 
 
 </pre>
