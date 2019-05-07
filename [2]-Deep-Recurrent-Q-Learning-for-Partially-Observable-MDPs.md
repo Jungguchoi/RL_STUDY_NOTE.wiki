@@ -1,9 +1,28 @@
 * Algorithm : Deep Recurrent Q-Learning (DRQN)
 * 논문 링크 : https://arxiv.org/pdf/1507.06527.pdf
 * 2017년도 1월 11일 published
+* 참고자료 링크 : https://jay.tech.blog/2017/02/06/deep-recurrent-q-learning/
 
 ## Introduction
 <pre>
+1. 최근 새롭게 제시된 DQN 에이전트는 사람 수준의 성능을 보여주었음.
+   (현재 state에 대한 가능한 action의 Q-value를 estimation하는 것)
+
+2. 하지만, DQN은 제한된 과거의 state의 갯수에 제한되는 특징을 가지고 있음.
+   (직전의 4개의 state만을 input으로 활용)
+
+3. 그러므로, 직전의 4개 state들 보다 정보량을 더 필요로 하는 게임은 master가 힘드며,
+   MDP 대신 Partially-observable Markov decision process(POMDP)가 됨.
+   (real-world task들은 POMDP인 것이 많음)
+
+4. 저자들은 위 한계점을 극복하기 위해서 기존 DQN 에이전트에 LSTM구조를 추가한 
+   새로운 Deep Recurrent Q-Network(DRQN)이라는 에이전트를 제시하고자 함.
+   (DQN구조에 recurrency 요소를 추가)
+</pre>
+
+## Methods
+<pre>
+1. Deep Q-learning
 
 
 </pre>
