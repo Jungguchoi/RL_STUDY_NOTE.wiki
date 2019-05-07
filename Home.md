@@ -10,8 +10,8 @@
 # Key papers in Deep RL
 ## 1. Model-Free RL
 ## a) Deep Q-learning
-#### [[1] Playing Atari with Deep Reinforcement Learning, Mnih et al, 2013. Algorithm: DQN](https://github.com/Jungguchoi/RL_STUDY_NOTE/wiki/%5B1%5D-Human-level-control-through-deep-reinforcement-learning)
-#### [[2] Deep Recurrent Q-Learning for Partially Observable MDPs, Hausknecht and Stone, 2015. Algorithm: Deep Recurrent Q-Learning(DRQN)](https://github.com/Jungguchoi/RL_STUDY_NOTE/wiki/%5B2%5D-Deep-Recurrent-Q-Learning-for-Partially-Observable-MDPs)
+#### [[1] Playing Atari with Deep Reinforcement Learning, Mnih et al, 2013.(Algorithm: Deep Q-Network)](https://github.com/Jungguchoi/RL_STUDY_NOTE/wiki/%5B1%5D-Human-level-control-through-deep-reinforcement-learning)
+#### [[2] Deep Recurrent Q-Learning for Partially Observable MDPs, Hausknecht and Stone, 2015.(Algorithm: Deep Recurrent Q-Learning,DRQN)](https://github.com/Jungguchoi/RL_STUDY_NOTE/wiki/%5B2%5D-Deep-Recurrent-Q-Learning-for-Partially-Observable-MDPs)
 #### [3]	Dueling Network Architectures for Deep Reinforcement Learning, Wang et al, 2015. Algorithm: Dueling DQN.
 #### [4]	Deep Reinforcement Learning with Double Q-learning, Hasselt et al 2015. Algorithm: Double DQN.
 #### [5]	Prioritized Experience Replay, Schaul et al, 2015. Algorithm: Prioritized Experience Replay (PER).
