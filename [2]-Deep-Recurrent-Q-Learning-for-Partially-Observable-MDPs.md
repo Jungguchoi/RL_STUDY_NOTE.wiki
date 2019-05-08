@@ -31,10 +31,13 @@
 
 1-3) replay memory, target network, adjusted learning-rate 이렇게 3가지 테크닉을
      적용하여 stable한 학습이 가능토록 함.
-
 <div>
-
+<img width="762" alt="dqn_loss_fuct" src="https://user-images.githubusercontent.com/35019316/57384584-d8cbd100-71eb-11e9-812d-91ac50c847d3.png">
 </div>
+
+2.Partial Observability
+
+2-1)
 
 
 </pre>
