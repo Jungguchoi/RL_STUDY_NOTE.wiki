@@ -29,6 +29,9 @@
 
 1-2) 미분가능한 loss function을 minimize 하도록 뉴럴넷의 파라미터를 업데이트 해나감.
 
+1-3) replay memory, target network, adjusted learning-rate 이렇게 3가지 테크닉을
+     적용하여 stable한 학습이 가능토록 함.
+
 <div>
 
 </div>
