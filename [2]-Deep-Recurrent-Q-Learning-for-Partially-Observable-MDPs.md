@@ -40,10 +40,18 @@
 6-2) Partial Observable Markov Decision Process(POMDP) 대한 설명
   - 6개의 tuple로 구성
 <div>
-
+<img width="438" alt="pomdp_1" src="https://user-images.githubusercontent.com/35019316/57385899-424cdf00-71ee-11e9-8500-99c55f78fb67.png">
 </div>
   - o는 partial observation에 대한 확률분포를 의미
-  - 
+<img width="241" alt="pomdp_2" src="https://user-images.githubusercontent.com/35019316/57385900-424cdf00-71ee-11e9-876f-4bd60e4fb3d8.png">
+  - vanilla Q-learning에서는 POMDP 조건을 구별하고 반영가능한 메커니즘이 없음.
+    (MDP와 POMDP의 Q-value의 차이를 반영하지 못함)
+<div>
+<img width="517" alt="pomdp_3" src="https://user-images.githubusercontent.com/35019316/57385902-42e57580-71ee-11e9-8134-c332270101a7.png">
+</div>
+</pre>
 
+## DRQN Architecture
+<pre>
 
 </pre>
