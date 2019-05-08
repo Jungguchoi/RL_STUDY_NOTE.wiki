@@ -5,7 +5,7 @@
 * 블로그 링크 : https://spinningup.openai.com/en/latest/spinningup/keypapers.html
 * 리스트의 순서대로 읽어나가며 내용을 정리할 것이며, 논문을 이해하기 위해서 필요한 부가적인 논문에 대해서는 순서에 상관없이 정리할 계획입니다.
 * 부족하거나 잘못된 내용에 대해서는 가감없는 비판 부탁드립니다.(ktf7659@naver.com)
-* 작성일 : 2019년 5월 4일 (ver1.0)
+
 
 # Key papers in Deep RL
 ## 1. Model-Free RL
