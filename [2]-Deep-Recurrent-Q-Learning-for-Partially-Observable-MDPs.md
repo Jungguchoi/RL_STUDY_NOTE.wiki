@@ -38,6 +38,11 @@
 6-1) real-world env에서는 Markov property를 유지하기 힘듬.
 
 6-2) Partial Observable Markov Decision Process(POMDP) 대한 설명
+  - 6개의 tuple로 구성
+<div>
+
+</div>
+  - o는 partial observation에 대한 확률분포를 의미
   - 
 
 
