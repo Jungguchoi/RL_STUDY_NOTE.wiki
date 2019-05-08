@@ -102,6 +102,15 @@
 <div>
 <img width="863" alt="dqn_algorithm_training" src="https://user-images.githubusercontent.com/35019316/57228699-63c39480-704f-11e9-8c8b-d27465e853c9.png">
 </div>
+
+6. DQN의 Loss function
+<div>
+
+</div>
+
+<div>
+
+</div>
 </pre>
 
 ## Result
