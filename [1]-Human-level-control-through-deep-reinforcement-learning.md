@@ -104,13 +104,15 @@
 </div>
 
 6. DQN의 Loss function
-<div>
 
+<div>
+<img width="977" alt="dqn_loss_function1" src="https://user-images.githubusercontent.com/35019316/57382601-378f4b80-71e8-11e9-9ef5-8cdbcb41435e.png">
 </div>
 
 <div>
-
+<img width="992" alt="dqn_loss_function2" src="https://user-images.githubusercontent.com/35019316/57382602-3827e200-71e8-11e9-92ab-c631e036f438.png">
 </div>
+
 </pre>
 
 ## Result
