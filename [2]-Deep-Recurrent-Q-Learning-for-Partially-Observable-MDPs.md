@@ -24,5 +24,14 @@
 <pre>
 1. Deep Q-learning
 
+1-1) DQN은 세타라는 파라미터를 가진 뉴럴넷을 활용하여 Q-value를 approximation하도록
+     구성한 모델임.
+
+1-2) 미분가능한 loss function을 minimize 하도록 뉴럴넷의 파라미터를 업데이트 해나감.
+
+<div>
+
+</div>
+
 
 </pre>
