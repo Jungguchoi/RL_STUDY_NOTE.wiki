@@ -67,9 +67,42 @@
   - 여러 유사한 architecture를 Beam Rider 게임으로 evaluation함.
   - first non-convolutional layer를 LSTM layer로 대체한 architecture와
     first, second fully connected layer 사이에 LSTM layer를 추가한 architec
-    -ture를 비교하는 실험을 진행.
-<div>
+    ture를 비교하는 실험을 진행.
+  - LSTM layer 후에 Rectifier layer 추가시 오히려 performance가 감소함.
 
+<div>
+<img width="481" alt="drqn_appendix_a_result" src="https://user-images.githubusercontent.com/35019316/57461074-51e12c00-72b1-11e9-89b8-6a367875c7bb.png">
 </div>
+  - LSTM의 recurrency에 frame stacking을 결합하여 실험을 진행함.
+    (매 time step마다 4개의 latest frame들을 stack)
+  - 하지만, 이론과 달리 performance가 증가하는 결과를 보여주지는 못함.
+
+</pre>
+
+## Stable Recurrent Updates
+<pre>
+1. 모델 구조 학습을 위해, 두가지 타입의 업데이트를 고려함.
+
+2. Bootstrapped Sequential updates:
+  - replay memory로부터 episode들을 선택함.
+  - episode들의 시작점부터 업데이트를 시작함.
+
+3. Bootstrapped Random Updates:
+  - replay memeory로부터 episode들을 선택함.
+  - episode의 random한 시점에서 부터 업데이트를 시작함.
+  - unroll iteraion time-step까지 진행.
+
+4. 두가지 타입의 업데이트 방법 비교 
+  - sequential update는 LSTM 구조에 장점을 더해줌.
+  - 하지만, sequential sampling experience는 DQN의
+    random sampling 특성을 위반함.
+  - random update는 random sampling 특성을 잘 유지하지만,
+    LSTM 구조 측면에서는 단점임.
+  - 실험결과, 두 방법은 성능 차이를 보이지는 않았으며, 본 연구에서
+    는 random update 방법을 활용하여 진행함.
+</pre>
+
+## Atari Games: MDP or POMDP?
+<pre>
 
 </pre>
