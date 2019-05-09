@@ -54,6 +54,22 @@
 ## DRQN Architecture
 <pre>
 <div>
+<img width="574" alt="drqn_architecture" src="https://user-images.githubusercontent.com/35019316/57458539-81416a00-72ac-11e9-9ff7-b2bc73e167aa.png">
+</div>
+1. 기존 DQN 구조에서 첫번째 fully connected layer를 recurrent LSTM layer로
+   대체한 구조임.
+
+2. 모델의 input으로 84x84의 전처리된 이미지를 사용함.
+
+3. 마지막 linear layer를 통해서 개별 action에 대한 Q-value를 output으로 내뱉음.
+
+4. Appendix A: alternative architecture
+  - 여러 유사한 architecture를 Beam Rider 게임으로 evaluation함.
+  - first non-convolutional layer를 LSTM layer로 대체한 architecture와
+    first, second fully connected layer 사이에 LSTM layer를 추가한 architec
+    -ture를 비교하는 실험을 진행.
+<div>
 
 </div>
+
 </pre>
