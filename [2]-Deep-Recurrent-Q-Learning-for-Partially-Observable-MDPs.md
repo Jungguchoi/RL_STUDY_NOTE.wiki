@@ -104,5 +104,20 @@
 
 ## Atari Games: MDP or POMDP?
 <pre>
+1. 아타리게임을 DQN에 적용시 에이전트는 console-generated game
+   screen만 의존함.
 
+2. single game screen은 state를 결정하기에 정보량이 부족하여 가장
+   최근의 4frame을 사용하여 추론.
+
+3. DQN연구의 저자들은 input으로 쓰는 4frame이 partially observable
+   한지 아닌지 확인하지 못하였음.
+
+4. 본 연구의 저자들은 DQN의 input인 4frame의 partial observability
+   를 보여주고자 함.
+</pre>
+
+## Flickering Atari Games
+<pre>
+1. 
 </pre>
