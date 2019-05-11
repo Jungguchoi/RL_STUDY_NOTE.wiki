@@ -110,16 +110,34 @@
 2. single game screen은 state를 결정하기에 정보량이 부족하여 가장
    최근의 4frame을 사용하여 추론.
 
-3. DQN연구의 저자들은 input으로 쓰는 4frame이 partially observable
-   한지 아닌지 확인하지 못하였음.
+3. 최근 4frame을 제공함으로써 POMDP였었던 game도 MDP조건으로 변화함.
 
-4. 본 연구의 저자들은 DQN의 input인 4frame의 partial observability
-   를 보여주고자 함.
+4. 본 연구의 저자들은 DQN의 input인 4frame 수를 줄이지 않으면서 partial
+   observability를 소개할 방법이 필요하였음. 
 </pre>
 
 ## Flickering Atari Games
 <pre>
-1.  
+1. 앞 챕터에서 언급된 아타리게임에서의 partial observability를 보이기
+   위해 저자들은 'Flickering Pong'이라는 변형된 Pong게임 환경을 제공함.
+
+2. 'Flickering Pong'이라는 게임은 개별 time-step에서의 screen을 0.5
+   의 확률로 화면을 보여주거나 보여주지 않는다.
+   (fully revealed or fully obscured)
+
+3. 가려진 frame으로 인해 Pong게임은 POMDP 조건이 성립됨.
+
+4. Flickering Pong게임에서 이기기 위해서는 적절한 변수(공의 위치, 
+   속도, paddle의 위치 등등) 들에 대한 정보를 통합할 필요가 있으며, 
+   obsecured input에 대해 robust해야만 함.
+
+5. 실제로 모델의 convolution layer와 LSTM layer에서 정보들을 
+   잘 반영하는지 확인이 필요함.
+<div>
+
+</div>
+   
+   
 
 
 
