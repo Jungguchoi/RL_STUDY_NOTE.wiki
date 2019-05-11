@@ -147,5 +147,11 @@
 
 ## Evaluation on Standard Atari Games
 <pre>
-1. 
+1. 평가를 위해 9개의 아타리 게임을 적용함.
+
+2. 우선 POMDP조건이 아닌 MDP조건에서 DRQN을 적용하여
+   성능을 평가하고자 하였음.
+<div>
+
+</div>
 </pre>
