@@ -134,8 +134,11 @@
 5. 실제로 모델의 convolution layer와 LSTM layer에서 정보들을 
    잘 반영하는지 확인이 필요함.
 <div>
-
+<img width="425" alt="drqn_layer_result" src="https://user-images.githubusercontent.com/35019316/57567065-df865e00-740e-11e9-8f86-7e3527d6bd74.png">
 </div>
+6. figure의 위 3개는 10개 frame을 제공받은 3개의 convolution 
+   layer에서 filter 내 추출된 정보들이며 맨 아래는 1개의 frame만
+   을 제공받은 3개의 LSTM에서 추출된 정보이다.
    
    
 
