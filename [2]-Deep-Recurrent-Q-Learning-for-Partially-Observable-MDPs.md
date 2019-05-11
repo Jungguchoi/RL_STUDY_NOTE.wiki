@@ -209,7 +209,12 @@
 4. 또한, complete observation인 상황에서도 적용이 가능함을 확인함.
 </pre>
 
-## Self-
+## Self-feedback
 <pre>
+1. 강점: POMDP인 조건을 LSTM구조를 통하여 보완하고자 함.
 
+2. 단점: replay memory 유무를 비교하는 실험 결과를 넣었다면
+        LSTM의 영향을 더 알기 좋았을 것임.
+        그래도 극적인 효과를 가져오진 않았을 것 같고, 보완하는 정도
+        는 하지 않을까 싶음.
 </pre>
