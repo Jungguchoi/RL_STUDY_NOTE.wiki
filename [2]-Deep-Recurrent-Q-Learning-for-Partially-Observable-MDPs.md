@@ -152,6 +152,15 @@
 2. 우선 POMDP조건이 아닌 MDP조건에서 DRQN을 적용하여
    성능을 평가하고자 하였음.
 <div>
+<img width="580" alt="drqn_mdp_exp_result" src="https://user-images.githubusercontent.com/35019316/57567201-9fc07600-7410-11e9-94ca-a5ef3251f35a.png">
+</div>
+3. standard MDP조건에 DRQN을 적용시 몇몇 게임에서는
+   DQN보다 나은 성능을 보임.
+
+4. DRQN은 특히 'Frostbite'라는 게임에서 성능이 가장 우수
+   하였지만, 'Double Dunk'라는 게임에서는 성능이 가장 낮음
+   을 확인함.
+<div>
 
 </div>
 </pre>
