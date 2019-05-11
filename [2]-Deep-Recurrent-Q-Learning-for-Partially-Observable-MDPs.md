@@ -161,6 +161,11 @@
    하였지만, 'Double Dunk'라는 게임에서는 성능이 가장 낮음
    을 확인함.
 <div>
-
+<img width="526" alt="drqn_exp_result2" src="https://user-images.githubusercontent.com/35019316/57567241-3e4cd700-7411-11e9-9338-fabc99286e53.png">
 </div>
+</pre>
+
+## MDP to POMDP Generalization
+<pre>
+1. 
 </pre>
