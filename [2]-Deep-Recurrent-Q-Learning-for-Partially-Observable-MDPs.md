@@ -179,5 +179,37 @@
 
 ## Related Work
 <pre>
-1. 
+1. POMDP 조건의 policy gradient method에 LSTM network를
+   적용하였던 선행연구가 있었음.
+
+2. 본 연구는 policy gradient와는 달리 action-value function을
+   bootstrap하여 temporal-difference하게 update하는 방법론을 활
+   용하는 연구임.
+
+3. 또한, convolution layer와 LSTM layer를 함께 적용하여 pixel
+   로부터 직접적으로 feature를 representation하고자 한 연구임.
+
+4. 본 연구와 유사하게 LSTM 구조를 강화학습에 적용하여 text-based 
+   fantasy game을 recurrency를 통하여 개선하고자 한 선행연구가 있었음.
+   (연구의 아이디어는 유사하지만 적용한 domain이 달랐음)
+
+5. 하지만, 아타리게임보다 feature의 수도 훨씬 적었으며, 복잡도도 낮았음.
+</pre>
+
+## Discussion and Conclusion
+<pre>
+1. Real-world task는 불완전하며 noisy state info를 제공하는 경우 있음.
+
+2. 본 연구의 저자들은 POMDP 조건서 제공되는 noisy한 input에 대해 학습이 가
+   능한 LSTM구조가 결합된 Deep Recurrent Q-network를 제시.
+
+3. LSTM 구조의 recurrency가 convolution layer를 보완가능함을 실험을 통해
+   제시.
+
+4. 또한, complete observation인 상황에서도 적용이 가능함을 확인함.
+</pre>
+
+## Self-
+<pre>
+
 </pre>
