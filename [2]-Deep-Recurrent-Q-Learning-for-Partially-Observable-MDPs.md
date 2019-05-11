@@ -171,7 +171,13 @@
    자 함.
    (missing information의 비율을 점점 늘려가며 성능을 확인)
 <div>
-
+<img width="544" alt="drqn_pomdp_exp_result" src="https://user-images.githubusercontent.com/35019316/57567378-34c46e80-7413-11e9-901d-73cab1b66f91.png">
 </div>
+2. Partial observation의 비율을 늘려가며 적용한 상황에서도 
+   DRQN이 잘 작동하는 것을 확인함.
+</pre>
 
+## Related Work
+<pre>
+1. 
 </pre>
