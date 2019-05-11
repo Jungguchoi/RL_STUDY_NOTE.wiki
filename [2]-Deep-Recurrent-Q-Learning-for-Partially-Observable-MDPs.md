@@ -167,5 +167,11 @@
 
 ## MDP to POMDP Generalization
 <pre>
-1. 
+1. partial observabation인 상황에서도 잘 작동하는지 확인하고
+   자 함.
+   (missing information의 비율을 점점 늘려가며 성능을 확인)
+<div>
+
+</div>
+
 </pre>
