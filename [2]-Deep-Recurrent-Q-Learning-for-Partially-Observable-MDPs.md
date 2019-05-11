@@ -137,11 +137,15 @@
 <img width="425" alt="drqn_layer_result" src="https://user-images.githubusercontent.com/35019316/57567065-df865e00-740e-11e9-8f86-7e3527d6bd74.png">
 </div>
 6. figure의 위 3개는 10개 frame을 제공받은 3개의 convolution 
-   layer에서 filter 내 추출된 정보들이며 맨 아래는 1개의 frame만
-   을 제공받은 3개의 LSTM에서 추출된 정보이다.
-   
-   
+   layer(DQN)에서 filter 내 추출된 정보들이며 맨 아래는 1개의 
+   frame만을 제공받은 3개의 LSTM(DRQN)에서 추출된 정보이다. 
 
+7. 단일 frame만을 제공받은 상황에서도 LSTM unit은 필요한 정보들을
+   잘 추출하는 것을 확인함. 이러한 결과를 통해서 LSTM구조가 partial
+   observability인 상황에서도 보완이 가능함을 확인.
+</pre>
 
-
+## Evaluation on Standard Atari Games
+<pre>
+1. 
 </pre>
