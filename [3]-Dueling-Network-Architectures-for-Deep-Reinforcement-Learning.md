@@ -14,8 +14,31 @@
 3. 본 연구의 저자들은 model-free RL에 적합한 새로운 뉴럴넷 구조인
    Dueling architecture를 제시하고자 함.
 <div>
-
+<img width="717" alt="duelingdqn_architecture" src="https://user-images.githubusercontent.com/35019316/57588845-c4723600-7555-11e9-8092-8f9922a6f381.png">
 </div>
 
-4. 
+4. Deuling architecture는 state-value function과 action에 
+   대한 advantage function 2가지를 따로 estimation하는 구조임.
+
+5. 직관적으로 설명해보자면, 개별 state에 대해서 action에 대한 영향들을
+   학습하는 것과는 무관하게 어떠한 state가 valuable한지 아닌지를 학습
+   할수 있는 장점을 지님.
+
+6. Related Work
+- value와 advantage function을 분리하여 적용하는 개념은 이미 1993년도
+  Baird라는 연구자의 연구로부터 제시된 개념임.
+- 그 후로 1995, 1996년도에 관련 후속연구가 있었음.
+  (advantage updating 등등..)
+- 하지만, 본 연구에서는 선행연구에서와는 다르게 모델 구조 자체를 분리하여 개념을
+  적용하는 것으로 무수한 model-free RL에 적용이 가능함.
+- Policy gradient 분야에서 시작한 advantage function에 대한 연구는 
+  많은 선행연구들이 존재.
+- 본 연구와 유사한 흐름을 적용한 선행연구는, policy gradient에서 분산을 줄
+  이기 위해서 advantage function을 적용한 Schulman et al.(2015) 연구
+  가 있음.
+</pre>
+
+## Background
+<pre>
+
 </pre>
