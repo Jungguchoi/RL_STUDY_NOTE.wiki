@@ -49,8 +49,9 @@
 3. 에이전트가 stochastic policy를 따를때, state-action pair
    (s,a)와 state s는 아래와 같이 정의할 수 있음.
 <div>
-
+<img width="943" alt="dueldqn_value_function" src="https://user-images.githubusercontent.com/35019316/57738815-fc12e680-76eb-11e9-9357-0c435b1f9b60.png">
 </div>
+
 4. dynamic programming을 통해서 state-value function
    (Q-function)을 recursively 풀수 있음.
 
