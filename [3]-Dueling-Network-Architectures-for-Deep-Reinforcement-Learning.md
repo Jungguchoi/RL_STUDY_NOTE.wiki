@@ -40,5 +40,19 @@
 
 ## Background
 <pre>
-1.
+1. sequential decision making setup을 한 상황을 고려해보자.
+   (강화학습의 기본적인 framework)
+
+2. 에이전트는 expected discounted return을 maximize 해야함.
+   (에이전트의 목표)
+
+3. 에이전트가 stochastic policy를 따를때, state-action pair
+   (s,a)와 state s는 아래와 같이 정의할 수 있음.
+<div>
+
+</div>
+4. dynamic programming을 통해서 state-value function
+   (Q-function)을 recursively 풀수 있음.
+
+4. 우리는 optimal 
 </pre>
