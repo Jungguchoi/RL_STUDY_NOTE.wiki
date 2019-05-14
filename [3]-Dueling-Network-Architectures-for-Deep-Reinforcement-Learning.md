@@ -106,5 +106,13 @@
 <img width="1000" alt="스크린샷 2019-05-15 오전 8 54 09" src="https://user-images.githubusercontent.com/35019316/57739567-0e425400-76ef-11e9-8ee7-edab9bc490c2.png">
 </div>
 
-11. 
+11. Prioritized Replay
+  - 중요한 포인트는, high expected learning progress
+    (기준은 TD-error)를 보이는 experience tuple들의 
+    replay probability를 증가시키는 것.
+</pre>
+
+## The Dueling Network Architecture
+<pre>
+
 </pre>
