@@ -51,9 +51,27 @@
 <div>
 <img width="943" alt="dueldqn_value_function" src="https://user-images.githubusercontent.com/35019316/57738815-fc12e680-76eb-11e9-9357-0c435b1f9b60.png">
 </div>
-
 4. dynamic programming을 통해서 state-value function
    (Q-function)을 recursively 풀수 있음.
 
-4. 우리는 optimal 
+4. 우리는 optimal Q-function을 아래와 같이 정의할수 있으며,
+<div>
+
+</div>
+   위 수식은 다음 두 조건을 따름.
+<div>
+
+</div>
+
+5. 위 정의에 따라 optimal Q function을 bellman equation으로
+   풀어본다면 아래와 같음.
+<div>
+
+</div>
+
+6. 또한, Q-function과 value와 관련된 중요한 함수인 advantage 
+   function가 있음.
+<div>
+
+</div> 
 </pre>
