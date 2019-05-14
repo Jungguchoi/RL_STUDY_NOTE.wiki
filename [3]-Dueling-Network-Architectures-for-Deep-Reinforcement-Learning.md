@@ -103,6 +103,8 @@
   - DDQN의 loss function은 아래와 같음.
     (단순히 DQN에서 target만 변화한 형태)
 <div>
-
+<img width="1000" alt="스크린샷 2019-05-15 오전 8 54 09" src="https://user-images.githubusercontent.com/35019316/57739567-0e425400-76ef-11e9-8ee7-edab9bc490c2.png">
 </div>
+
+11. 
 </pre>
