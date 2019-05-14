@@ -86,7 +86,12 @@
   - DQN의 loss function은 아래와 같이 정의되고, iteratively
     optimize됨.
 <div>
+<img width="923" alt="스크린샷 2019-05-15 오전 8 46 48" src="https://user-images.githubusercontent.com/35019316/57739311-16e65a80-76ee-11e9-8112-4193e353b2b1.png">
+</div>
+  - target network와 experience replay를 통해 기존 한계점으로 
+    지적되던 sample간 correlation을 해결하고자 하였으며, 반영된
+    loss function은 아래와 같음.
+<div>
 
 </div>
-  - 
 </pre>
