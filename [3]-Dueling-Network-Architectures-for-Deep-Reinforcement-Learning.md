@@ -54,24 +54,25 @@
 4. dynamic programming을 통해서 state-value function
    (Q-function)을 recursively 풀수 있음.
 
-4. 우리는 optimal Q-function을 아래와 같이 정의할수 있으며,
+5. 우리는 optimal Q-function을 아래와 같이 정의할수 있으며,
 <div>
-
+<img width="653" alt="스크린샷 2019-05-15 오전 8 37 36" src="https://user-images.githubusercontent.com/35019316/57739014-e05c1000-76ec-11e9-8ad8-ffec9a676bc9.png">
 </div>
    위 수식은 다음 두 조건을 따름.
 <div>
-
+<img width="512" alt="스크린샷 2019-05-15 오전 8 38 03" src="https://user-images.githubusercontent.com/35019316/57739012-dfc37980-76ec-11e9-8304-00a3e2e7393e.png">
+<img width="1012" alt="스크린샷 2019-05-15 오전 8 37 48" src="https://user-images.githubusercontent.com/35019316/57739013-e05c1000-76ec-11e9-9990-2153251dd86b.png">
 </div>
 
-5. 위 정의에 따라 optimal Q function을 bellman equation으로
+6. 위 정의에 따라 optimal Q function을 bellman equation으로
    풀어본다면 아래와 같음.
 <div>
-
+<img width="921" alt="스크린샷 2019-05-15 오전 8 38 12" src="https://user-images.githubusercontent.com/35019316/57739011-dfc37980-76ec-11e9-8b57-e4d1fbc32069.png">
 </div>
 
-6. 또한, Q-function과 value와 관련된 중요한 함수인 advantage 
+7. 또한, Q-function과 value와 관련된 중요한 함수인 advantage 
    function가 있음.
 <div>
-
+<img width="622" alt="스크린샷 2019-05-15 오전 8 38 21" src="https://user-images.githubusercontent.com/35019316/57739010-dfc37980-76ec-11e9-8372-63625805c865.png">
 </div> 
 </pre>
