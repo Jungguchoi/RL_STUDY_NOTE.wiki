@@ -92,6 +92,17 @@
     지적되던 sample간 correlation을 해결하고자 하였으며, 반영된
     loss function은 아래와 같음.
 <div>
+<img width="1070" alt="스크린샷 2019-05-15 오전 8 50 06" src="https://user-images.githubusercontent.com/35019316/57739426-7d6b7880-76ee-11e9-88fd-69677e4e650e.png">
+</div>
+
+10. Double Deep Q-network
+  - DQN의 문제점으로 지적되었던 over-estimation을 해결하기 위해
+    Double Q-learning을 적용
+    (추후 이 논문도 정리할 계획입니다)
+
+  - DDQN의 loss function은 아래와 같음.
+    (단순히 DQN에서 target만 변화한 형태)
+<div>
 
 </div>
 </pre>
