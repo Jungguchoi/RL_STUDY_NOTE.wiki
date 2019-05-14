@@ -75,4 +75,18 @@
 <div>
 <img width="622" alt="스크린샷 2019-05-15 오전 8 38 21" src="https://user-images.githubusercontent.com/35019316/57739010-dfc37980-76ec-11e9-8372-63625805c865.png">
 </div> 
+8. 직관적으로 설명하자면, 특정 state s가 얼마나 좋은지에 대해서 
+   value function V가 판단할수 있도록 함.
+   (Q function에서 state의 value를 뺀 것이 advantage func.)
+
+9. Deep Q-network
+  - Q function을 parameter theta를 통해 parameterize한것이
+    DQN임.
+
+  - DQN의 loss function은 아래와 같이 정의되고, iteratively
+    optimize됨.
+<div>
+
+</div>
+  - 
 </pre>
