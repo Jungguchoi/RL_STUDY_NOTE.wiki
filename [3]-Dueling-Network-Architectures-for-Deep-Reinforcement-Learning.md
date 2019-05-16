@@ -114,5 +114,5 @@
 
 ## The Dueling Network Architecture
 <pre>
-
+1. 
 </pre>
