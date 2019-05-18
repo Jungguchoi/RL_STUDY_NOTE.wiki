@@ -139,10 +139,10 @@
 6.저자들은 여러 variation을 시도하며 아래 수식과 같음.
 <div>
 1)
-
+<img width="794" alt="dueling_dqn_variation1" src="https://user-images.githubusercontent.com/35019316/57970369-7a58dc80-79bb-11e9-9d16-0074c3955aa6.png">
 </div>
 <div>
 2)
-
+<img width="793" alt="dueling_dqn_variation2" src="https://user-images.githubusercontent.com/35019316/57970370-7af17300-79bb-11e9-813d-6fbf60d29dba.png">
 </div>
 </pre>
