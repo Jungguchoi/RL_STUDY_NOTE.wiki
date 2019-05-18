@@ -168,7 +168,10 @@
  - single stream과 double stream architecture를 비교함.
  - 결과는 아래와 같음(세부적인 실험 셋팅은 논문 참고).
 <div>
-
+<img width="1241" alt="deuling_dqn_exp1" src="https://user-images.githubusercontent.com/35019316/57970584-e0466380-79bd-11e9-8d2c-15df20572256.png">
 </div>
+
+4.2 General Atari Game-playing
+ - 
 
 </pre>
