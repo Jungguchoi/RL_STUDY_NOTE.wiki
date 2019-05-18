@@ -172,6 +172,7 @@
 </div>
 
 4.2 General Atari Game-playing
+ - 57개의 아타리게임에 적용하여 성능을 비교하고자 함.
  - 
 
 </pre>
