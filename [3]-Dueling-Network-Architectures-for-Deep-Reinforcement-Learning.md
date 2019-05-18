@@ -136,15 +136,16 @@
    (결국 parameter가 업데이트 될때는, true Q-function을 target으로
    업데이트를 진행할 것이기 때문에)
 
-6.저자들은 여러 variation을 시도하며 아래 수식과 같음.
+6. 저자들은 여러 variation을 시도하며 아래 수식과 같음.
 <div>
-1)
+  1)
 <img width="794" alt="dueling_dqn_variation1" src="https://user-images.githubusercontent.com/35019316/57970369-7a58dc80-79bb-11e9-9d16-0074c3955aa6.png">
 </div>
 <div>
-2)
+  2)
 <img width="793" alt="dueling_dqn_variation2" src="https://user-images.githubusercontent.com/35019316/57970370-7af17300-79bb-11e9-813d-6fbf60d29dba.png">
 </div>
+  (실험에서는 2번 수식을 사용하여 진행)
 
 7. 위와 같은 수식의 모델을 적용시, action이 optimal한 deterministic
    action*이라면 A항은 0이 되므로 좌변의 Q-funtion항은 우변의 Advant
@@ -156,7 +157,11 @@
 
 9. 예시를 참고.
 <div>
-
+<img width="479" alt="dueling_dqn_example" src="https://user-images.githubusercontent.com/35019316/57970516-f6075900-79bc-11e9-9a12-6a17639842af.png">
 </div>
-   
+</pre>
+
+## Experiments
+<pre>
+4.1 
 </pre>
