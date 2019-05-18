@@ -128,6 +128,8 @@
 
 4. 앞선 모델 구조를 수식으로 정리하면 아래와 같음.
 <div>
-
+<img width="923" alt="dueling_dqn_수식" src="https://user-images.githubusercontent.com/35019316/57970294-84c6a680-79ba-11e9-9433-743a7dc58d65.png">
 </div>
+
+5.
 </pre>
