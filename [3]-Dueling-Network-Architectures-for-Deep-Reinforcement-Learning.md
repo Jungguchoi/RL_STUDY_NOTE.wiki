@@ -131,5 +131,18 @@
 <img width="923" alt="dueling_dqn_수식" src="https://user-images.githubusercontent.com/35019316/57970294-84c6a680-79ba-11e9-9433-743a7dc58d65.png">
 </div>
 
-5.
+5. 하지만, 앞선 수식과 같은 형태의 모델구조에서는 V와 A가 개별적으로 estima
+   tion한다고 확인할수 없는 구조임.
+   (결국 parameter가 업데이트 될때는, true Q-function을 target으로
+   업데이트를 진행할 것이기 때문에)
+
+6.저자들은 여러 variation을 시도하며 아래 수식과 같음.
+<div>
+1)
+
+</div>
+<div>
+2)
+
+</div>
 </pre>
