@@ -145,4 +145,18 @@
 2)
 <img width="793" alt="dueling_dqn_variation2" src="https://user-images.githubusercontent.com/35019316/57970370-7af17300-79bb-11e9-813d-6fbf60d29dba.png">
 </div>
+
+7. 위와 같은 수식의 모델을 적용시, action이 optimal한 deterministic
+   action*이라면 A항은 0이 되므로 좌변의 Q-funtion항은 우변의 Advant
+   age항과 같도록 수식이 정리됨.
+
+8. 결과적으로, 아무 action이나 선택을 하여도 상관없는 state에서는 advan
+   tage항이 무의미해진다는 것을 의미하고 에이전트가 올바른 action을 선택하
+   였을 시, advantage항이 사라지게 됨.
+
+9. 예시를 참고.
+<div>
+
+</div>
+   
 </pre>
