@@ -163,5 +163,12 @@
 
 ## Experiments
 <pre>
-4.1 
+4.1 Policy evaluation
+ - corridor 환경을 활용
+ - single stream과 double stream architecture를 비교함.
+ - 결과는 아래와 같음(세부적인 실험 셋팅은 논문 참고).
+<div>
+
+</div>
+
 </pre>
