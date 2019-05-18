@@ -114,5 +114,20 @@
 
 ## The Dueling Network Architecture
 <pre>
-1. 
+1. 본 연구에서 제시하는 모델 구조의 장점은 많은 state에서 개별 action에 대한
+   value를 estimation할 필요가 없음.
+   (하지만, 많은 bootstrapping based algorithm들은 value를 estimat
+   ion하는 것이 굉장히 중요함)
+
+2. original DQN구조의 마지막 fully connected layer를 두가지 흐름으로 
+   대체하며(value + advantage function), 최종적으로 다시 흐름이 합쳐져
+   single Q-function 값을 output으로 내뱉음.
+
+3. 결국, 기존 DQN 모델구조와 output이 동일하기 때문에 여러 기존 부가적인 알
+   고리즘들을 적용 가능한것이 장점임.
+
+4. 앞선 모델 구조를 수식으로 정리하면 아래와 같음.
+<div>
+
+</div>
 </pre>
