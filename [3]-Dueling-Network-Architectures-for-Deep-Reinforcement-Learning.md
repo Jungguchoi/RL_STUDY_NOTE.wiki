@@ -210,8 +210,18 @@
  - PER은 rank-based sampling을 적용하여 진행함.
  - 결과는 아래와 같음.
 <div>
-
+<img width="591" alt="스크린샷 2019-05-21 오전 7 29 26" src="https://user-images.githubusercontent.com/35019316/58055896-3b34b200-7b9a-11e9-8684-241a634e61f2.png">
 </div>
 
 5. Saliency maps
+ - value, advantage stream의 역할에 대한 이해를 위해 saliency
+   map을 적용함.
+   (Simonyan et al.2013)
+ - 적용 결과는 위 Figure2와 같음.
+   (결국 시각화 후 해당 stream의 기능을 확인한듯)
+</pre>
+
+## Discussion
+<pre>
+
 </pre>
