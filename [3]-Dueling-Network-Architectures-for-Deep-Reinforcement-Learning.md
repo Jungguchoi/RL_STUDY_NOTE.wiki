@@ -202,5 +202,16 @@
  - 실험 결과는 위 table1에 포함.
 
 4. Combining with Prioritized Experience Replay
- - 
+ - dueling network 구조는 다른 algorithmic improvement기법들과
+   쉽게 결합이 가능함.
+ - prioritized experienced replay와 deuling network를 결합하
+   여 그 성능을 확인하고자 하였음.
+ - 나머지 기본 모델 구조는 위 실험들과 동일하게 진행함.
+ - PER은 rank-based sampling을 적용하여 진행함.
+ - 결과는 아래와 같음.
+<div>
+
+</div>
+
+5. Saliency maps
 </pre>
