@@ -181,15 +181,15 @@
  - 실험은 random starting point에서 30번의 no-op action을
    에이전트가 진행 후 score를 비교함.
 <div>
-
+<img width="677" alt="스크린샷 2019-05-21 오전 7 03 44" src="https://user-images.githubusercontent.com/35019316/58054807-b6946480-7b96-11e9-8601-4cb4813563fc.png">
 </div>
  - 57개 게임에서의 평균 score를 비교한 결과는 아래와 같음.
 <div>
-
+<img width="654" alt="스크린샷 2019-05-21 오전 7 04 11" src="https://user-images.githubusercontent.com/35019316/58054806-b5fbce00-7b96-11e9-82f4-c515670c4f7c.png">
 </div>
  - 선행연구의 모델보다 improvement된 정도를 비교한 결과는 아래와 같음.
 <div>
-
+<img width="663" alt="스크린샷 2019-05-21 오전 7 03 58" src="https://user-images.githubusercontent.com/35019316/58054805-b5fbce00-7b96-11e9-9fb5-933a3f341ebe.png">
 </div> 
 
 </pre>
