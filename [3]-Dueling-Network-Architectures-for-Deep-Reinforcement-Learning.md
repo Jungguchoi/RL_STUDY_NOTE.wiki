@@ -163,7 +163,7 @@
 
 ## Experiments
 <pre>
-4.1 Policy evaluation
+1. Policy evaluation
  - corridor 환경을 활용
  - single stream과 double stream architecture를 비교함.
  - 결과는 아래와 같음(세부적인 실험 셋팅은 논문 참고).
@@ -171,8 +171,25 @@
 <img width="1241" alt="deuling_dqn_exp1" src="https://user-images.githubusercontent.com/35019316/57970584-e0466380-79bd-11e9-8d2c-15df20572256.png">
 </div>
 
-4.2 General Atari Game-playing
+2. General Atari Game-playing
  - 57개의 아타리게임에 적용하여 성능을 비교하고자 함.
- - 
+ - 실험의 기본 setup은 van Hasselt et al.(2015)논문을 따름.
+ - dueling network 학습 시 DDQN알고리즘을 적용함.
+ - 선행연구의 DQN과 동일한 구조를 적용하였고, gradient clipping
+   을 추가적으로 적용함.
+ - 비교할 모델로 single stream 구조의 모델을 적용함.
+ - 실험은 random starting point에서 30번의 no-op action을
+   에이전트가 진행 후 score를 비교함.
+<div>
+
+</div>
+ - 57개 게임에서의 평균 score를 비교한 결과는 아래와 같음.
+<div>
+
+</div>
+ - 선행연구의 모델보다 improvement된 정도를 비교한 결과는 아래와 같음.
+<div>
+
+</div> 
 
 </pre>
