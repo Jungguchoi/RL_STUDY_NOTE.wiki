@@ -223,5 +223,21 @@
 
 ## Discussion
 <pre>
+1. dueling network 구조의 장점은 state-value function을 효율적
+   으로 학습이 가능하다는 점임.
 
+2. Q-value의 magnitude에 덜 민감하게되어 학습에 용이.
+   (에이전트가 action을 선택할 때, 두가지 선택지 사이의 차이가 너무 
+   크면 기본 셋팅과는 다르게 greedy policy와 같게 돌연 변하는 현상이
+   있다고 함) 
+</pre>
+
+## Conclusion
+<pre>
+1. 새로운 아키텍쳐를 제시함.
+
+2. 기존 algorithmic improvement기법을 적용하여 결과를 확인함.
+
+3. 앞선 실험의 결과를 근거로 본 알고리즘이 다양한 도메인에서 SOTA
+   가 될수 있음을 제시.
 </pre>
