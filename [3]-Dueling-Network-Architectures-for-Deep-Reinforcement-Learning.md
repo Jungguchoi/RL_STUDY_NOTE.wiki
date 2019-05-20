@@ -192,4 +192,15 @@
 <img width="663" alt="스크린샷 2019-05-21 오전 7 03 58" src="https://user-images.githubusercontent.com/35019316/58054805-b5fbce00-7b96-11e9-9fb5-933a3f341ebe.png">
 </div> 
 
+3. Robustness to human starts.
+ - 30번의 no-op action 후 평가의 단점은 에이전트가 아타리 게임을 학습
+   하기에 어려울 수 있다는 것임.
+ - human expert trajectory 중 100개의 starting point를 샘플링
+   하여 그 지점을 시작점으로 적용하고 그 지점 이후로 108,000 프레임 후
+   에피소드에 대한 평가를 진행함.
+   (위 실험 셋팅을 Human Start라 명명)
+ - 실험 결과는 위 table1에 포함.
+
+4. Combining with Prioritized Experience Replay
+ - 
 </pre>
