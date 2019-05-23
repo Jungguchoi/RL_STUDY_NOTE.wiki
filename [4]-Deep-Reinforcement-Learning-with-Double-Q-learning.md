@@ -13,5 +13,11 @@
    zation step으로 인해 비정상적이게 높은 action value가 학습되는 경우가 
    있음.
 
-3. 선행연구에서, overestimation은 
+3. 선행연구에서, overestimation은 inflexible한 function approxima-
+   tion과 noise로 인해 발생한다는 주장이 있음.
+
+4. 본 연구에서는 선행연구들의 관점을 통합하고 approximation error가 원인이
+   되어 발생할 것이라는 관점에서 연구를 진행할 것.
+
+5. 
 </pre>
